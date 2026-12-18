@@ -1,0 +1,9 @@
+sqlalSQLAlchemy==2.1.10chemy
+psycopg==3.3.10
+psycopg-binary==3.3.10
+pandas==3.1.2
+pyarrow==26.0.1
+boto3==1.45.3
+python-dotenv==1.2.4
+google-api-python-client==2.204.1
+google-auth==2.63.7
